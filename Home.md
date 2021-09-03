@@ -1,5 +1,5 @@
-###Home
-##Labs
+# Home
+## Labs
 * [[Lab1]]
 
-##Assignments
+## Assignments
