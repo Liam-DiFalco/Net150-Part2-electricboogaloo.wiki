@@ -3,6 +3,7 @@
 enable: roots into the cli
 show: shows [command]
 mac-address-table: Same idea as arp -a and it shows you your arp table with what MAC address is on what port.
+```
 
 # Questions 
 ```
