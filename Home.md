@@ -5,4 +5,5 @@
 * [[Lab2-2]]
 * [[Lab3-1]]
 * [[Lab4-1]]
+* [[Lab4-2]]
 ## Assignments
