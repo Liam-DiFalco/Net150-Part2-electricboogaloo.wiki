@@ -8,13 +8,13 @@ not
 - Network
 
 Throw
--Transport
+- Transport
 
 Salami
--Session
+- Session
 
 Pizza
--Presentation
+- Presentation
 
 Away
--Application
+- Application
