@@ -7,7 +7,7 @@
 11111111	11111111	11111111	11000000	26	6	
 						
 						
-CIDR	Total Host	Useful host 	Bin represent			
+CIDR	|Total Host|	|Useful host| 	Bin represent			
 ```
 /20	4096	4094	11111111111111111111000000000000			
 ```
