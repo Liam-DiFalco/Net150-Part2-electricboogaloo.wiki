@@ -9,3 +9,13 @@ Static Routes on edge routers- they are hand made routes that can bridge two net
 ```
 Don't use it, just use RIPv2
 If you forget what to do, just add any and every network available to any other network and eventually it will work, just make note of the subnet mask.
+```
+
+# Issues with static routing
+``
+old
+Troublesome
+Confusing
+If you forget procedure it is more of a guess than anything
+Just use RIP
+```
