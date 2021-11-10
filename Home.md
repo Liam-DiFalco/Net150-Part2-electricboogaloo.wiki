@@ -10,6 +10,7 @@
 * [[Lab5-1]]
 * [[Lab6-2]]
 
+* [[Lab9-1]]
 ## Test Materials
 * [[Subnetting]]
 * [[Topology]]
