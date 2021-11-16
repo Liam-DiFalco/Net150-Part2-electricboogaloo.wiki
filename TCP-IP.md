@@ -10,3 +10,9 @@ In your own word describe how the TCP 3 way handshake works
  - Alternatively you take the fish and give them the money, and say have a nice day and go home, this is the FIN packet
 
  -  The fish in this allegory can be replaced with anything. 
+
+# Content
+```
+TCP is a three way handshake with a SYN, SYN-ACK and a ACK
+It is a very common form of data transfer and one of the most prevalent forms of connections
+It is vulnerable to SYN flooding and port attacks
