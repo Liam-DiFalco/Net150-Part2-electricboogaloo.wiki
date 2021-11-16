@@ -11,7 +11,7 @@ In your own word describe how the TCP 3 way handshake works
 
  -  The fish in this allegory can be replaced with anything. 
 ```
-# Content
+# TCP
 ```
 TCP is a three way handshake with a SYN, SYN-ACK and a ACK
 It is a very common form of data transfer and one of the most prevalent forms of connections
