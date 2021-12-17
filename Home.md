@@ -22,4 +22,5 @@
 * [[Roles]]
 * [[Addresses]]
 * [[Ripv2]]
+* [[Static Routing]]
 ## Assignments
